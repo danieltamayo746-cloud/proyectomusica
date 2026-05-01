@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"type":"java","name":"App","request":"launch","mainClass":"App","classPaths":["${workspaceFolder}/bin","${workspaceFolder}/lib/jackson-annotations-2.18.1.jar","${workspaceFolder}/lib/jackson-core-2.18.3.jar","${workspaceFolder}/lib/jackson-databind-2.18.3.jar","${workspaceFolder}/lib/jl1.0.jar"],"vmArgs":"-Dfile.encoding=UTF-8"}]}

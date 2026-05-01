@@ -1,0 +1,35 @@
+{
+  "artistas": [
+    {
+      "nombre": "Bad Bunny",
+      "carpeta": "badbunny",
+      "tipo": "Solista",
+      "pais": "Puerto Rico",
+      "canciones": [
+        {"titulo": "calladita", "duracion": "4:12", "año": "2019", "genero": "Reggaeton"},
+        {"titulo": "titi me pregunto", "duracion": "4:04", "año": "2022", "genero": "Reggaeton"}
+      ]
+    },
+    {
+      "nombre": "Feid",
+      "carpeta": "feid",
+      "tipo": "Solista",
+      "pais": "Colombia",
+      "canciones": [
+        {"titulo": "amor de mi vida", "duracion": "3:11", "año": "2022", "genero": "Reggaeton"},
+        {"titulo": "la pasamos cabron", "duracion": "3:45", "año": "2023", "genero": "Reggaeton"},
+        {"titulo": "si tu supieras", "duracion": "3:28", "año": "2021", "genero": "Pop"}
+      ]
+    },
+    {
+      "nombre": "Karol G",
+      "carpeta": "karolg",
+      "tipo": "Solista",
+      "pais": "Colombia",
+      "canciones": [
+        {"titulo": "ay dios mio", "duracion": "3:30", "año": "2023", "genero": "Reggaeton"},
+        {"titulo": "bichota", "duracion": "3:19", "año": "2020", "genero": "Reggaeton"}
+      ]
+    }
+  ]
+}
